@@ -12,6 +12,9 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 * Dimensions - 38 x 18 mm (estimated)
 * License - CERN Open Hardware Licence v1.2
 
+## Schematic
+![](lofive-schematic.png)
+
 ## Installing LoFive Enabled Freedom-E SDK
 The Freedom-E SDK version that is ported for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
