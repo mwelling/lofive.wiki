@@ -1,4 +1,4 @@
-# LoFive Documentation Home
+# LoFive Documentation
 
 ![](lofive.png)
 LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https://www.sifive.com/products/freedom-e310/) open source SoC evaluation kit. The E310 leverages the Free and Open RISC-V Instruction Set Architecture originally developed by UC Berkeley and now has wide industry support via the [RISC-V Foundation](https://riscv.org/).
