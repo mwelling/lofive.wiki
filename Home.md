@@ -15,7 +15,7 @@ LoFive is a lightweight SiFive Freedom E310 open source SoC evaluation kit. The 
 ## Installing LoFive Enabled Freedom-E SDK
 The Freedom-E SDK version that is ported for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
-Note: The instructions for installing and compiling the SDK are provided in the README of the repository.
+_**Note**_: The instructions for installing and compiling the SDK are provided in the README of the repository.
 
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
@@ -46,7 +46,7 @@ For instance to compile and load the LED fade demo:
 make software PROGRAM=led_fade BOARD=freedom-e300-lofive
 make upload PROGRAM=led_fade BOARD=freedom-e300-lofive
 ```
-Note: This SDK only supports running on Linux.
+_**Note**_: This SDK only supports running on Linux.
 
 ### Programming Bootloader using Freedom-E SDK
 Some of the early units of the LoFive may have been deployed without the bootloader installed. If a previously loaded program does not load automatically on reset or power cycle the bootloader is likely not installed.
