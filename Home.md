@@ -17,8 +17,9 @@ The on-board flash is programmed via JTAG and a special RISC-V version of OpenOC
 LoFive currently supports using the FT2232H-56Q FTDI breakout adapter.
 
 Wire the breakout adapter as follows:
+
 | LoFive Pin | FT2232H-56Q Breakout Pin |
-| ---------- | ------------------------ |
+|:----------:|:------------------------:|
 | +5Vin      | VBS                      |
 | GND        | GND                      |
 | TRSTN      | AD5                      |
