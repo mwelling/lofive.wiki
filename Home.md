@@ -18,7 +18,7 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 * Misc - 1x reset button, 16 MHz crystal
 * Power Supply - 5V via pin 1 on header; Operating Voltage: 3.3 V and 1.8 V
 * Dimensions - 38 x 18 mm (estimated)
-* License - CERN Open Hardware Licence v1.2
+* License - ![CERN Open Hardware Licence v1.2](https://www.ohwr.org/licenses/cern-ohl/license_versions/v1.2)
 
 ## Schematic
 ![](lofive-schematic.png)
