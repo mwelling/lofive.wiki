@@ -24,7 +24,7 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 ![](lofive-schematic.png)
 
 ## Installing LoFive Enabled Freedom-E SDK
-The Freedom-E SDK version that is ported for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
+The Freedom-E SDK port for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
 _**Note**_: The instructions for installing and compiling the SDK are provided in the README of the repository.
 
