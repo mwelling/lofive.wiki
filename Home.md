@@ -13,9 +13,7 @@ LoFive is a lightweight SiFive Freedom E310 open source SoC evaluation kit. The 
 * License - CERN Open Hardware Licence v1.2
 
 ## Installing LoFive Enabled Freedom-E SDK
-The Freedom-E SDK version that is ported for LoFive hosted here:
-
-[https://github.com/mwelling/freedom-e-sdk](https://github.com/mwelling/freedom-e-sdk)
+The Freedom-E SDK version that is ported for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
 Note: The instructions for installing and compiling the SDK are provided in the README of the repository.
 
