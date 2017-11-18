@@ -12,6 +12,13 @@ LoFive is a lightweight SiFive Freedom E310 open source SoC evaluation kit. The 
 * Dimensions - 38 x 18 mm (estimated)
 * License - CERN Open Hardware Licence v1.2
 
+## Installing LoFive Enabled Freedom-E SDK
+The Freedom-E SDK version that is ported for LoFive hosted here:
+
+[https://github.com/mwelling/freedom-e-sdk](https://github.com/mwelling/freedom-e-sdk)
+
+Note: The instructions for installing and compiling the SDK are provided in the README of the repository.
+
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
 The on-board flash is programmed via JTAG and a special RISC-V version of OpenOCD built into the Freedom-E SDK.
@@ -31,18 +38,21 @@ Wire the breakout adapter as follows:
 | UART0.TX   | BD1                      |
 | UART0.RX   | BD0                      |
 
-This will power the board and allow you to program it with an updated Freedom-E SDK.
-
-### Installing LoFive Enabled Freedom-E SDK
-The Freedom-E SDK version that is ported for LoFive is here:
-[https://github.com/mwelling/freedom-e-sdk](https://github.com/mwelling/freedom-e-sdk)
-
-Note: The instructions for installing and compiling the SDK are provided in the README of the repository.
+This will power the board and allow you to program it with the LoFive enabled Freedom-E SDK linked above.
 
 ### Programming LoFive using Freedom-E SDK
 Once the SDK is installed and compiled you can load the code via make upload.
 
 For instance to load the LED demo:
-    make upload PROGRAM=led_fade BOARD=freedom-e300-lofive
-
+```bash
+make upload PROGRAM=led_fade BOARD=freedom-e300-lofive
+```
 Note: This SDK only supports running on Linux.
+
+### Programming Bootloader using Freedom-E SDK
+Some of the early units of the LoFive may have been deployed without the bootloader installed. If a previously loaded program does not load automatically on reset or power cycle the bootloader is likely not installed.
+
+To program the bootloader to the LoFive run the following from the Freedom-E SDK:
+```bash
+make software upload PROGRAM=double_tap_dontboot BOARD=freedom-e300-lofive-blank
+```
