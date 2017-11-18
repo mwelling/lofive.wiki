@@ -24,17 +24,17 @@ LoFive currently supports using the FT2232H-56Q FTDI breakout adapter.
 
 Wire the breakout adapter as follows:
 
-| LoFive Pin | FT2232H-56Q Breakout Pin |
-|:----------:|:------------------------:|
-| +5Vin      | VBS                      |
-| GND        | GND                      |
-| TRSTN      | AD5                      |
-| TCK        | AD0                      |
-| TDO        | AD2                      |
-| TMS        | AD3                      |
-| TDI        | AD1                      |
-| UART0.TX   | BD1                      |
-| UART0.RX   | BD0                      |
+| LoFive Pin | FTDI Breakout Pin |
+|:----------:|:-----------------:|
+| +5Vin      | VBS               |
+| GND        | GND               |
+| TRSTN      | AD5               |
+| TCK        | AD0               |
+| TDO        | AD2               |
+| TMS        | AD3               |
+| TDI        | AD1               |
+| UART0.TX   | BD1               |
+| UART0.RX   | BD0               |
 
 This will power the board and allow you to program with the LoFive enabled Freedom-E SDK linked above.
 
