@@ -2,6 +2,14 @@
 
 ![](lofive.png)
 LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https://www.sifive.com/products/freedom-e310/) open source SoC evaluation kit. The E310 leverages the Free and Open RISC-V Instruction Set Architecture originally developed by UC Berkeley and now has wide industry support via the [RISC-V Foundation](https://riscv.org/).
+# Table of Contents
+  * [Specifications](#specifications)
+  * [Schematic](#schematic)
+  * [Installing LoFive Enabled Freedom-E SDK](#installing-lofive-enabled-freedom-e-sdk)
+  * [Programming using FT2232H-56Q FTDI UART breakout](#programming-using-ft2232h-56q-ftdi-uart-breakout)
+     * [Connecting FT2232H-56Q to LoFive](#connecting-ft2232h-56q-to-lofive)
+     * [Programming LoFive using Freedom-E SDK](#programming-lofive-using-freedom-e-sdk)
+     * [Programming Bootloader using Freedom-E SDK](#programming-bootloader-using-freedom-e-sdk)
 
 ## Specifications
 * MCU – SiFive Freedom E310 (FE310) 32-bit RV32IMAC processor @ up to 320+ MHz (1.61 DMIPS/MHz)
