@@ -36,13 +36,14 @@ Wire the breakout adapter as follows:
 | UART0.TX   | BD1                      |
 | UART0.RX   | BD0                      |
 
-This will power the board and allow you to program it with the LoFive enabled Freedom-E SDK linked above.
+This will power the board and allow you to program with the LoFive enabled Freedom-E SDK linked above.
 
 ### Programming LoFive using Freedom-E SDK
-Once the SDK is installed and compiled you can load the code via make upload.
+Once the SDK is installed and compiled you can load the code via make commands.
 
-For instance to load the LED demo:
+For instance to compile and load the LED fade demo:
 ```bash
+make software PROGRAM=led_fade BOARD=freedom-e300-lofive
 make upload PROGRAM=led_fade BOARD=freedom-e300-lofive
 ```
 Note: This SDK only supports running on Linux.
