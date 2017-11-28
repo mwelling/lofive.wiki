@@ -32,7 +32,7 @@ _**Note**_: The instructions for installing and compiling the SDK are provided i
 ## Configuring host for FT2232H-56Q FTDI UART breakout
 In order to use the FTDI breakout from a non-root user a few steps are required to enable access.
 
-First the udev.d rules need to be installed:
+First the udev rules need to be installed:
 ```bash
 cd freedom-e-sdk
 sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
@@ -41,7 +41,7 @@ Next add your user to the plugdev group:
 ```bash
 sudo adduser $(whoami) plugdev
 ```
-Next restart udev.d service and logout of the current session:
+Next restart udev service and logout of the current session:
 ```bash
 sudo service udev restart
 exit
