@@ -6,6 +6,7 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
   * [Specifications](#specifications)
   * [Schematic](#schematic)
   * [Installing LoFive Enabled Freedom-E SDK](#installing-lofive-enabled-freedom-e-sdk)
+  * [Configuring host for FT2232H-56Q FTDI UART breakout](#configuring-host-for-ft2232h-56q-ftdi-uart-breakout)
   * [Programming using FT2232H-56Q FTDI UART breakout](#programming-using-ft2232h-56q-ftdi-uart-breakout)
      * [Connecting FT2232H-56Q to LoFive](#connecting-ft2232h-56q-to-lofive)
      * [Programming LoFive using Freedom-E SDK](#programming-lofive-using-freedom-e-sdk)
@@ -27,6 +28,25 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 The Freedom-E SDK port for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
 _**Note**_: The instructions for installing and compiling the SDK are provided in the README of the repository.
+
+## Configuring host for FT2232H-56Q FTDI UART breakout
+In order to use the FTDI breakout from a non-root user a few steps are required to enable user access.
+
+First the udev.d rules need to be installed:
+```bash
+cd freedom-e-sdk
+sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
+```
+Next add you user to the plugdev group:
+```bash
+sudo useradd -G plugdev $(whoami)
+```
+Next restart udev.d service and logout of the current session:
+```bash
+sudo service udev restart
+exit
+```
+Now the open the SDK in a new console and you should be ready to use the FTDI programmer.
 
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
