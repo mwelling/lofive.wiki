@@ -39,7 +39,7 @@ sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
 ```
 Next add you user to the plugdev group:
 ```bash
-sudo useradd -G plugdev $(whoami)
+sudo adduser $(whoami) plugdev
 ```
 Next restart udev.d service and logout of the current session:
 ```bash
