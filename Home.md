@@ -30,14 +30,14 @@ The Freedom-E SDK port for LoFive hosted here: [LoFive Freedom-E SDK](https://gi
 _**Note**_: The instructions for installing and compiling the SDK are provided in the README of the repository.
 
 ## Configuring host for FT2232H-56Q FTDI UART breakout
-In order to use the FTDI breakout from a non-root user a few steps are required to enable user access.
+In order to use the FTDI breakout from a non-root user a few steps are required to enable access.
 
 First the udev.d rules need to be installed:
 ```bash
 cd freedom-e-sdk
 sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
 ```
-Next add you user to the plugdev group:
+Next add your user to the plugdev group:
 ```bash
 sudo adduser $(whoami) plugdev
 ```
