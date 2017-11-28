@@ -51,7 +51,7 @@ Now the open the SDK in a new console and you should be ready to use the FTDI pr
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
 The on-board flash is programmed via JTAG and a special RISC-V version of OpenOCD built into the Freedom-E SDK.
-LoFive currently supports using the FT2232H-56Q FTDI breakout adapter.
+LoFive currently supports using the [FT2232H-56Q Mini MDL](http://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT2232H-56Q_Mini_Module.pdf) FTDI breakout adapter.
 
 Wire the breakout adapter as follows:
 
