@@ -26,7 +26,27 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 ## Installing LoFive Enabled Freedom-E SDK
 The Freedom-E SDK port for LoFive hosted here: [LoFive Freedom-E SDK](https://github.com/mwelling/freedom-e-sdk)
 
-_**Note**_: The instructions for installing and compiling the SDK are provided in the README of the repository.
+### Cloning the SDK
+```bash
+git clone --recursive https://github.com/mwelling/freedom-e-sdk.git
+cd freedom-e-sdk
+```
+
+### Checking out legacy SDK for Lofive R0
+```bash
+git checkout lofive
+git submodule update --init --recursive
+```
+
+**Note**: The legacy SDK builds the toolchain and utilities from scratch. Refer to the README on this branch for more information.
+
+### Checking out new SDK for Lofive R1
+```bash
+git checkout lofive
+git submodule update --init --recursive
+```
+
+**Note**: The new SDK uses a pre-built toolchain and openocd. Refer to the README on this branch for more information.
 
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
@@ -49,7 +69,8 @@ Wire the breakout adapter as follows:
 
 This will power the board and allow you to program with the LoFive enabled Freedom-E SDK linked above.
 
-### Programming LoFive using Freedom-E SDK
+## Programming to LoFive R0 using the legacy SDK
+### Programming LoFive with a demo
 Once the SDK is installed and compiled you can load the code via make commands.
 
 For instance to compile and load the LED fade demo:
@@ -59,10 +80,21 @@ make upload PROGRAM=led_fade BOARD=freedom-e300-lofive
 ```
 _**Note**_: This SDK only supports running on Linux.
 
-### Programming Bootloader using Freedom-E SDK
+### Programming the bootloader
 Some of the early units of the LoFive may have been deployed without the bootloader installed. If a previously loaded program does not load automatically on reset or power cycle the bootloader is likely not installed.
 
 To program the bootloader to the LoFive run the following from the Freedom-E SDK:
 ```bash
 make software upload PROGRAM=double_tap_dontboot BOARD=freedom-e300-lofive-blank
+```
+## Programming to LoFive R1 using the new SDK
+### Programming the bootloader
+```bash
+make PROGRAM=lofive-boot TARGET=lofive-r1-bootloader upload 
+```
+_**Note**_: You only have to run this once to load the initial bootloader.
+
+## Programming a demo
+```bash
+make PROGRAM=sifive-welcome TARGET=lofive-r1 upload
 ```
