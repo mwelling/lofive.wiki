@@ -8,9 +8,8 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
   * [Installing LoFive Enabled Freedom-E SDK](#installing-lofive-enabled-freedom-e-sdk)
   * [Configuring host for FT2232H-56Q FTDI UART breakout](#configuring-host-for-ft2232h-56q-ftdi-uart-breakout)
   * [Programming using FT2232H-56Q FTDI UART breakout](#programming-using-ft2232h-56q-ftdi-uart-breakout)
-     * [Connecting FT2232H-56Q to LoFive](#connecting-ft2232h-56q-to-lofive)
-     * [Programming LoFive using Freedom-E SDK](#programming-lofive-using-freedom-e-sdk)
-     * [Programming Bootloader using Freedom-E SDK](#programming-bootloader-using-freedom-e-sdk)
+  * [Programming to LoFive R0 using the legacy SDK](#programming-to-lofive-r0-using-the-legacy-sdk)
+  * [Programming to LoFive R1 using the new SDK](#programming-to-lofive-r1-using-the-new-sdk)
 
 ## Specifications
 * MCU – SiFive Freedom E310 (FE310) 32-bit RV32IMAC processor @ up to 320+ MHz (1.61 DMIPS/MHz)
