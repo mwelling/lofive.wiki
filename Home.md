@@ -22,6 +22,9 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 * License - [CERN Open Hardware Licence v1.2](https://www.ohwr.org/licenses/cern-ohl/license_versions/v1.2)
 
 ## Schematic
+### R1
+![](lofive-r1-schematic.png)
+### R0
 ![](lofive-schematic.png)
 
 ## Installing LoFive Enabled Freedom-E SDK
