@@ -6,6 +6,7 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
   * [Specifications](#specifications)
   * [Schematic](#schematic)
   * [Installing LoFive Enabled Freedom-E SDK](#installing-lofive-enabled-freedom-e-sdk)
+  * [Configuring host for FT2232H-56Q FTDI UART breakout](#configuring-host-for-ft2232h-56q-ftdi-uart-breakout)
   * [Programming using FT2232H-56Q FTDI UART breakout](#programming-using-ft2232h-56q-ftdi-uart-breakout)
      * [Connecting FT2232H-56Q to LoFive](#connecting-ft2232h-56q-to-lofive)
      * [Programming LoFive using Freedom-E SDK](#programming-lofive-using-freedom-e-sdk)
@@ -21,6 +22,9 @@ LoFive is a lightweight [SiFive](https://www.sifive.com/) [Freedom E310](https:/
 * License - [CERN Open Hardware Licence v1.2](https://www.ohwr.org/licenses/cern-ohl/license_versions/v1.2)
 
 ## Schematic
+### R1
+![](lofive-r1-schematic.png)
+### R0
 ![](lofive-schematic.png)
 
 ## Installing LoFive Enabled Freedom-E SDK
@@ -48,10 +52,29 @@ git submodule update --init --recursive
 
 **Note**: The new SDK uses a pre-built toolchain and openocd. Refer to the README on this branch for more information.
 
+## Configuring host for FT2232H-56Q FTDI UART breakout
+In order to use the FTDI breakout from a non-root user a few steps are required to enable access.
+
+First the udev rules need to be installed:
+```bash
+cd freedom-e-sdk
+sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
+```
+Next add your user to the plugdev group:
+```bash
+sudo adduser $(whoami) plugdev
+```
+Next restart udev service and logout of the current session:
+```bash
+sudo service udev restart
+exit
+```
+Now the open the SDK in a new console and you should be ready to use the FTDI programmer.
+
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
 The on-board flash is programmed via JTAG and a special RISC-V version of OpenOCD built into the Freedom-E SDK.
-LoFive currently supports using the FT2232H-56Q FTDI breakout adapter.
+LoFive currently supports using the [FT2232H-56Q Mini MDL](http://www.ftdichip.com/Support/Documents/DataSheets/Modules/DS_FT2232H-56Q_Mini_Module.pdf) FTDI breakout adapter.
 
 Wire the breakout adapter as follows:
 
