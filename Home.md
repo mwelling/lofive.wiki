@@ -45,7 +45,7 @@ git submodule update --init --recursive
 
 ### Checking out new SDK for Lofive R1
 ```bash
-git checkout lofive
+git checkout lofive-r1
 git submodule update --init --recursive
 ```
 
