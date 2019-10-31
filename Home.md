@@ -117,7 +117,7 @@ make PROGRAM=lofive-boot TARGET=lofive-r1-bootloader upload
 ```
 _**Note**_: You only have to run this once to load the initial bootloader.
 
-## Programming a demo
+### Programming a demo
 ```bash
 make PROGRAM=sifive-welcome TARGET=lofive-r1 upload
 ```
