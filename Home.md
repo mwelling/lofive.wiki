@@ -57,8 +57,8 @@ In order to use the FTDI breakout from a non-root user a few steps are required 
 
 First the udev rules need to be installed:
 ```bash
-cd freedom-e-sdk
-sudo cp openocd/contrib/60-openocd.rules /etc/udev/rules.d
+wget https://raw.githubusercontent.com/riscv/riscv-openocd/riscv/contrib/60-openocd.rules
+sudo mv 60-openocd.rules /etc/udev/rules.d
 ```
 Next add your user to the plugdev group:
 ```bash
