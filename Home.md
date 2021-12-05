@@ -69,7 +69,7 @@ Next restart udev service and logout of the current session:
 sudo service udev restart
 exit
 ```
-Now a new console `cd` into the SDK direction and you should be ready to use the FTDI programmer using the instructions below.
+Now a new console, `cd` into the SDK directory and you should be ready to use the FTDI programmer using the instructions below.
 
 ## Programming using FT2232H-56Q FTDI UART breakout
 ### Connecting FT2232H-56Q to LoFive
